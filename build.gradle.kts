@@ -17,7 +17,7 @@ plugins {
 	id("org.graalvm.buildtools.native") version "1.1.19"
 
 	id("com.google.cloud.tools.jib") version "3.5.4"
-	id("net.researchgate.release") version "3.2.0"
+	id("net.researchgate.release") version "4.0.0"
 	id("org.sonarqube") version "7.6.0.18749"
 
 	kotlin("jvm") version "2.4.21"
